@@ -1,0 +1,39 @@
+.whole-thing{
+    justify-content: center;
+    display: flex;
+    max-width: 100%;
+}
+
+.answer-box{
+    background-color: white;
+    text-align: right;
+}
+
+.numbers{
+    display: flex;
+    flex-direction: column;
+    border: grey 15px solid;
+    font-size: 40px;
+    color:aliceblue;
+}
+
+.digit{
+    padding: 15px;
+}
+
+.row{
+    display: flex;
+}
+
+
+#borders{
+    flex:1;
+    border: 2px solid gray;
+}
+
+.all-the-buttons{
+    background-color: #36393e;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
